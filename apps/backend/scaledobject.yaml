@@ -10,7 +10,7 @@ spec:
   cooldownPeriod: 60
   minReplicaCount: 1
   maxReplicaCount: 5
-  advanced:                                # <-- ADD THIS BLOCK
+  advanced:                               
     horizontalPodAutoscalerConfig:
       behavior:
         scaleDown:
@@ -19,5 +19,5 @@ spec:
     - type: cpu
       metricType: Utilization
       metadata:
-        value: "50"                        # <-- RAISE THIS FROM 20 TO 50
+        value: "50"                        
 
