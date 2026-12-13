@@ -27,7 +27,7 @@ spec:
 
         env:
         - name: DB_HOST
-          value: "terraform-20261213060421140900000003.cx8eukckafxp.ap-south-1.rds.amazonaws.com"
+          value: "terraform-20261213105019608100000003.cx8eukckafxp.ap-south-1.rds.amazonaws.com"
         - name: DB_NAME
           value: "complaints_db"
         - name: DB_USER
