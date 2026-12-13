@@ -19,7 +19,7 @@ spec:
     spec:
       containers:
       - name: backend
-        image: diyacmenezes202/backend:3
+        image: diyacmenezes202/backend:5
         imagePullPolicy: Always
 
         ports:
