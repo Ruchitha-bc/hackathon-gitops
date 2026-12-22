@@ -21,7 +21,7 @@ spec:
       containers:
 
       - name: nginx
-        image: diyacmenezes202/frontend:21
+        image: diyacmenezes202/frontend:23
 
         ports:
         - containerPort: 80
